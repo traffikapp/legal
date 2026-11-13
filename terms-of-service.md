@@ -1,15 +1,15 @@
 # Terms of Service
 
-**TRAFFIK — El Paso Traffic Alerts**
-**Last updated: June 22, 2026**
+**Drivably — El Paso Traffic Alerts**
+**Last updated: November 2026**
 
 ## 1. Acceptance of Terms
 
-By downloading or using TRAFFIK, you agree to these Terms of Service. If you do not agree, do not use the app.
+By downloading or using Drivably, you agree to these Terms of Service. If you do not agree, do not use the app.
 
 ## 2. Description of Service
 
-TRAFFIK is a free traffic alert app for El Paso, TX and the Juárez border region. It provides:
+Drivably is a free traffic alert app for El Paso, TX and the Juárez border region. It provides:
 - Real-time traffic incident alerts from El Paso 911 dispatch
 - Border crossing wait times from the U.S. CBP public API
 - Community-submitted traffic reports
@@ -43,17 +43,19 @@ You agree not to:
 
 ## 6. Disclaimer of Warranties
 
-TRAFFIK is provided "as is" without warranties of any kind. Traffic and bridge wait time data is sourced from third parties (El Paso 911 dispatch, U.S. CBP) and may not always be accurate, complete, or up to date.
+Drivably is provided "as is" without warranties of any kind. Traffic and bridge wait time data is sourced from third parties (El Paso 911 dispatch, U.S. CBP) and may not always be accurate, complete, or up to date.
 
-**Do not rely solely on TRAFFIK for emergency or safety-critical decisions. Always follow official guidance and road signs.**
+**Do not rely solely on Drivably for emergency or safety-critical decisions. Always follow official guidance and road signs.**
+
+**Predictive alerts are a convenience, not a guarantee.** They may miss an incident, arrive late, or flag something that has already cleared, because they depend on public dispatch data, reports from other drivers, and how well the app has learned your routes. Do not rely on them for safety-critical decisions, and always follow road signs and official guidance.
 
 ## 7. Limitation of Liability
 
-To the fullest extent permitted by law, TRAFFIK and its developer shall not be liable for any damages arising from your use of the app, including but not limited to traffic incidents, accidents, or delays.
+To the fullest extent permitted by law, Drivably and its developer shall not be liable for any damages arising from your use of the app, including but not limited to traffic incidents, accidents, or delays.
 
-## 8. Free Service & Future Paid Features
+## 8. Free Service and Drivably Pro
 
-TRAFFIK is currently free to use. We may introduce optional paid features or a Pro subscription in the future. Free features will remain available. You will never be charged without your explicit consent.
+Drivably is free to use. Drivably Pro is an optional auto-renewing subscription that unlocks extra features. Pricing and billing are handled by the App Store or Google Play, and you can manage or cancel your subscription in your account settings there. Free features will remain available. You will never be charged without your explicit consent.
 
 ## 9. Termination
 

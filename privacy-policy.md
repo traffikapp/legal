@@ -1,7 +1,7 @@
 # Drivably Privacy Policy
 
 *El Paso traffic, bridge wait times and alerts.*
-*Last updated: November 2026*
+*Last updated: December 2026*
 
 ## The short version
 
@@ -50,6 +50,8 @@ While Drivably is open, your location shows what's happening near you, places th
 
 **Looking up an address.** On a drive's screen you can tap "Look up address". That sends that one spot to your phone's map service (Apple on iPhone, Google on Android) to find the address. We don't receive it.
 
+**Searching for a destination (iPhone).** When you use "Where to?" on the Map, what you type and the area around you are sent to Apple to find places, and your starting point and destination are sent to Apple to get driving routes. We don't receive or keep your searches. Checking a route for incidents happens on your phone.
+
 ## Who else handles your information
 
 We use a small number of service providers to run Drivably.
@@ -60,6 +62,7 @@ We use a small number of service providers to run Drivably.
 | **Expo** (with Apple's and Google's notification services) | Delivers alerts to your phone | Your notification address and the alert text |
 | **RevenueCat** | Keeps track of Pro subscriptions | A random account ID and your purchase status |
 | **Apple Maps** (iPhone) and **Google Maps** (Android) | Display the map and look up an address when you ask | Standard map requests from your phone, and the spot you ask about |
+| **Apple** (search and directions, iPhone) | Finds places and driving routes in "Where to?" | What you type, your starting point and your destination |
 | **OpenStreetMap (Nominatim)** | Finds an address when you type one | The address you type and your phone's internet address, not tied to your account |
 | **MyMemory** | Translates a report when you tap Translate | The text of that report |
 | **U.S. Customs and Border Protection** and the **National Weather Service** | Public bridge wait times and weather alerts | Nothing about you |
